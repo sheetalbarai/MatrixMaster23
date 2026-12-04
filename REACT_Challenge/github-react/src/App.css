@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin:0;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.app_container{
+  align-self: center;
+  width: 1000px;
+  margin: 0 auto;
+}
+
+.navbar{
+  padding :20px;
+  display: flex;
+  align-items: center;
+  margin: 0 auto;
+  border-bottom: 1px solid gray;
+  color: crimson;
+}
+
+footer{
+  padding :20px;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  border-top: 1px solid gray;
+  color: crimson;
+  
+  a{
+    text-decoration: none;
+  }
+
+}
+
+.user_profile{
+  margin:10px 0;
+  display: flex;
+  align-items: center;
+  gap :20px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid gray;
+}
+
+.user_profile_img img{
+  width: 200px;
+  height: 200px;
+
+}
+
+.user_profile_info {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid lightgray;
+  border-radius: 5px;
+  align-self: flex-start;
+  width: 100%;
+}
+
+.user_item{
+  padding : 10px;
+  border-bottom: 1px solid lightgray;
+  font-size:small
+}
+.user_item:last-child{
+  border-bottom: none;
+}
+
+.bold{
+  font-weight: bold;
+}
+
+.repo_list{
+  border: 1px solid lightgray;
+  border-radius: 5px;
+  margin: 10px 0;
+
+  a{
+    text-decoration: none;
+  }
+}
+
